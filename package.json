@@ -1,0 +1,17 @@
+{
+  "name": "whatsapp-reminder",
+  "version": "1.0.0",
+  "main": "reminder.js",
+  "scripts": {
+    "start": "node reminder.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.25.0",
+    "qrcode-terminal": "^0.12.0",
+    "node-cron": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
+
